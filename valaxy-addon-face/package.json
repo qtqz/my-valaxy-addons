@@ -1,7 +1,13 @@
 {
   "name": "valaxy-addon-face",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Valaxy 表情包插件，让你在文章中更方便地使用表情包。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qtqz/my-valaxy-addons.git",
+    "directory": "valaxy-addon-face"
+  },
   "keywords": [
     "valaxy",
     "addon",
@@ -9,5 +15,18 @@
     "emoji",
     "sticker"
   ],
-  "main": "index.ts"
+  "main": "index.ts",
+  "files": [
+    "components",
+    "node",
+    "img",
+    "index.ts",
+    "types.ts",
+    "valaxy.config.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "valaxy": "^0.19.0"
+  }
 }

@@ -1,9 +1,9 @@
 import { defineValaxyAddon } from 'valaxy'
 import pkg from '../package.json'
-import {faceOptions} from '../types'
+import type { FaceOptions } from '../types'
 
-export const addonFace = defineValaxyAddon<faceOptions>(options => ({
+export const addonFace = defineValaxyAddon<FaceOptions>(options => ({
   name: pkg.name,
-  enable: true,
-  options,
+  enable: options?.enable ?? true,
+  options: options ?? {},
 }))
